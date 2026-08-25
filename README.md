@@ -1,3 +1,5 @@
+
+
 # Quartz
 
 **A 45M parameter foundation tool-calling model for phones, wearables, smart home and robots.**
@@ -168,6 +170,7 @@ quartz/
 ```bash
 pip install -e ".[dev]"
 pytest -m "not slow and not needs_jax"    # numpy only, seconds
+pip install -e ".[dev,train]"
 pytest                                     # everything, needs the train extra
 ```
 
